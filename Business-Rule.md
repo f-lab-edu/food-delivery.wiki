@@ -52,7 +52,7 @@ update 발생 시 자동으로 NOW()로 설정
 1. 매장 전화번호 (tel)
 2. 매장 소개 (info)
 3. 배달가능지역 (delivery_location)
-4. 운영 시간 (operation_time)
+4. 운영 시간 (operating_time)
 5. 원산지정보 (origin_info)
 6. 안내 및 혜택 (notice)
 7. 최소주문금액 (min_order_price)
