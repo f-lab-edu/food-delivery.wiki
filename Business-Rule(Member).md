@@ -105,5 +105,5 @@ url :(PATCH) http://localhost/members/password<br>
 ## 5. 로그아웃
 <br>
 로그인이 되어있을 때만 로그아웃이 가능<br>
-url : http://localhost/members/logout<br>
+url :(GET) http://localhost/members/logout<br>
 성공시 상태값 : 200(OK)
