@@ -4,6 +4,7 @@
 - [Member](https://github.com/f-lab-edu/food-delivery/wiki/Business-Rule(Member))
 - [Shop](https://github.com/f-lab-edu/food-delivery/wiki/Business-Rule(Shop))
 - [Cart](https://github.com/f-lab-edu/food-delivery/wiki/Business-Rule(Cart))
+- [Address](https://github.com/f-lab-edu/food-delivery/wiki/Business-Rule(Address-Search))
 
 ### Issue Posting
 - [jun](https://github.com/f-lab-edu/food-delivery/wiki/Issue-Posting(jun))
