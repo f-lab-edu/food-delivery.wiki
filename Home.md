@@ -1,6 +1,6 @@
 # DelFood WIKI
 
-# Jenkins (비로그인시 Read-only)
+### Jenkins (비로그인시 Read-only)
 [Jenkins Server](https://github.com/f-lab-edu/food-delivery/wiki)
 
 ### Business Rule
@@ -11,3 +11,4 @@
 
 ### Issue Posting
 - [jun](https://github.com/f-lab-edu/food-delivery/wiki/Issue-Posting(jun))
+- [jinyoung](https://gaeggu.tistory.com/)
