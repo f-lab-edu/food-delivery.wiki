@@ -1,7 +1,7 @@
 # DelFood WIKI
 
 ### Jenkins (비로그인시 Read-only)
-[Jenkins Server](https://github.com/f-lab-edu/food-delivery/wiki)
+[Jenkins Server](http://106.10.51.119:8080/)
 
 ### Business Rule
 - [Member](https://github.com/f-lab-edu/food-delivery/wiki/Business-Rule(Member))
