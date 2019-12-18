@@ -12,7 +12,7 @@ https://deveric.tistory.com/62?category=350852
 ### 3. 대한민국 주소 정보를 테이블로 만들어 외래키로 관리하기
 https://deveric.tistory.com/66?category=350852
 
-### 4. 캐시 저장소로 Redis와 memcached중 어떤 것을 선택하는 것이 좋을### 까?
+### 4. 캐시 저장소로 Redis와 memcached중 어떤 것을 선택하는 것이 좋을까?
 https://deveric.tistory.com/65?category=346637
 
 ### 5. 주소 데이터의 빠른 검색을 위해 인덱스 설정하기
@@ -23,3 +23,9 @@ https://deveric.tistory.com/67
 
 ### 7. 서버 부하를 줄이기 위한 캐싱 적용
 https://deveric.tistory.com/71
+
+### 8. 1:N:M 관계 INSERT 시 N * M번의 쿼리 발생을 리팩토링하기
+https://deveric.tistory.com/73
+
+### 9. Mybatis <collection> 태그 N+1 문제 없이 사용하기
+https://deveric.tistory.com/74
