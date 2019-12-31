@@ -30,5 +30,5 @@ https://deveric.tistory.com/73
 ### 9. Mybatis <collection> 태그 N+1 문제 없이 사용하기
 https://deveric.tistory.com/74
 
-### 10. [이슈 #10] 푸시 메세지를 비동기로 처리하여 성능 개선하기
+### 10. 푸시 메세지를 비동기로 처리하여 성능 개선하기
 https://deveric.tistory.com/75
