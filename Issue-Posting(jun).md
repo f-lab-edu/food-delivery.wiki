@@ -32,3 +32,6 @@ https://deveric.tistory.com/74
 
 ### 10. 푸시 메세지를 비동기로 처리하여 성능 개선하기
 https://deveric.tistory.com/75
+
+### 11. CI/CD 서버 구축과 배포
+https://deveric.tistory.com/82
