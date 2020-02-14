@@ -35,3 +35,6 @@ https://deveric.tistory.com/75
 
 ### 11. CI/CD 서버 구축과 배포
 https://deveric.tistory.com/82
+
+### 12. Ngrinder로 진행한 성능 테스트
+https://deveric.tistory.com/83
